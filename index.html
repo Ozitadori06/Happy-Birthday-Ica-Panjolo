@@ -4,87 +4,204 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Happy Birthday Icaa Panjoloo</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff1f5;--bg2:#ffe0ea;--ink:#4a0d24;--muted:#7d3a52;--accent:#800020;--pink:#f4a7bd;--card:#fff;--line:rgba(128,0,32,.18);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#2b0614;--bg2:#3d0a1e;--ink:#ffe3ec;--muted:#f1b4c8;--accent:#f4a7bd;--pink:#800020;--card:#4a0d24;--line:rgba(244,167,189,.25)}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#2b0614;--bg2:#3d0a1e;--ink:#ffe3ec;--muted:#f1b4c8;--accent:#f4a7bd;--pink:#800020;--card:#4a0d24;--line:rgba(244,167,189,.25)}
-*{box-sizing:border-box}
+/* ===== HALAMAN UTAMA (file Anda) ===== */
+.theme-pana{--bg:#fff1f5;--bg2:#ffe0ea;--ink:#4a0d24;--muted:#7d3a52;--accent:#800020;--pink:#f4a7bd;--card:#fff;--line:rgba(128,0,32,.18);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){.theme-pana:not([data-theme="light"]){color-scheme:dark;--bg:#2b0614;--bg2:#3d0a1e;--ink:#ffe3ec;--muted:#f1b4c8;--accent:#f4a7bd;--pink:#800020;--card:#4a0d24;--line:rgba(244,167,189,.25)}}
+.theme-pana[data-theme="dark"]{color-scheme:dark;--bg:#2b0614;--bg2:#3d0a1e;--ink:#ffe3ec;--muted:#f1b4c8;--accent:#f4a7bd;--pink:#800020;--card:#4a0d24;--line:rgba(244,167,189,.25)}
+.theme-pana *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.7;overflow-wrap:break-word}
-h1,h2,h3{font-weight:400;line-height:1.15;margin:0 0 .5em}
-a{color:inherit}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:var(--bg);border-bottom:1px solid var(--line);font-family:system-ui,sans-serif;font-size:14px}
-nav b{font-family:Georgia,serif;font-size:20px;font-weight:400;font-style:italic;color:var(--accent)}
-nav div{display:flex;gap:18px;flex-wrap:wrap}
-nav a{text-decoration:none;opacity:.85}
-nav a:hover{opacity:1;color:var(--accent)}
-.hero{min-height:88vh;min-height:88svh;display:grid;place-items:center;text-align:center;padding:12vh 6vw;background:radial-gradient(circle at 20% 20%,var(--pink),transparent 55%),linear-gradient(160deg,var(--bg2),var(--bg) 60%,var(--bg2))}
-.eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
-.hero h1{font-size:clamp(48px,11vw,120px);font-style:italic;color:var(--accent)}
-.hero p{max-width:520px;margin:0 auto 1.6em;font-size:20px;color:var(--muted)}
-/* FOTO BERANDA: ganti image.jpg dengan nama file foto Anda */
-.hero{background:linear-gradient(rgba(43,6,20,.55),rgba(43,6,20,.55)),url("image.jpg") center/cover no-repeat}
-.hero h1,.hero .eyebrow,.hero p{color:#fff}
-
-section{padding:90px 6vw;max-width:1100px;margin:0 auto}
-h2{font-size:clamp(32px,5vw,52px)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px}
-.grid+.grid{margin-top:22px}
-.photo{aspect-ratio:4/3;border-radius:14px;display:flex;align-items:flex-end;padding:18px;color:#fff;font-style:italic;background:linear-gradient(160deg,#f4a7bd,#800020)}
-.photo.b{background:linear-gradient(200deg,#ffc9d9,#a3123a)}
-.photo.c{background:linear-gradient(120deg,#e87a9a,#4a0d24)}
-.story small,.num{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
-.story small{display:block;margin-top:14px}
-.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.tags span{font:12px system-ui,sans-serif;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
-.alt{background:var(--bg2);max-width:none}
-.alt>div{max-width:1100px;margin:0 auto}
-.quote{font-size:clamp(24px,3.6vw,38px);font-style:italic;max-width:780px;color:var(--accent)}
-.about{display:grid;grid-template-columns:minmax(200px,320px) 1fr;gap:40px;align-items:center}
-.about .photo{aspect-ratio:4/5}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
-.card ul{padding-left:18px;margin:0;color:var(--muted);font-family:system-ui,sans-serif;font-size:14px}
-blockquote{margin:0;font-style:italic}
-blockquote cite{display:block;margin-top:10px;font:12px system-ui,sans-serif;letter-spacing:.1em;color:var(--accent);font-style:normal}
-.social{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}
-.social a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--accent)}
-.social a:hover{background:var(--accent);color:var(--bg)}
-.social svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#kontak{text-align:center}
-.long{max-width:760px;color:var(--muted);font-size:19px}.long p{margin:0 0 1.2em}
-footer{padding:40px 6vw;text-align:center;background:var(--accent);color:var(--bg);font:14px system-ui,sans-serif}
-
-/* ===== TOMBOL MUSIK ===== */
-.musik-box{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:10;display:flex;align-items:center;gap:10px}
-.musik,.musik-next{border-radius:50%;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(74,13,36,.35)}
-.musik{width:52px;height:52px;border:0;background:var(--accent);color:var(--bg)}
-.musik-next{width:42px;height:42px;background:var(--card);color:var(--accent);border:1px solid var(--line)}
-.musik-next svg{width:18px;height:18px;fill:currentColor}
-.musik svg{width:22px;height:22px;fill:currentColor}
-.musik.on{animation:berdenyut 2s ease-in-out infinite}
+#v-panasea{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.7;overflow-wrap:break-word}
+#v-panasea h1,#v-panasea h2,#v-panasea h3{font-weight:400;line-height:1.15;margin:0 0 .5em}
+#v-panasea a{color:inherit}
+#v-panasea nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:var(--bg);border-bottom:1px solid var(--line);font-family:system-ui,sans-serif;font-size:14px}
+#v-panasea nav b{font-family:Georgia,serif;font-size:20px;font-weight:400;font-style:italic;color:var(--accent)}
+#v-panasea nav div{display:flex;gap:18px;flex-wrap:wrap}
+#v-panasea nav a{text-decoration:none;opacity:.85}
+#v-panasea nav a:hover{opacity:1;color:var(--accent)}
+#v-panasea .hero{min-height:88vh;min-height:88svh;display:grid;place-items:center;text-align:center;padding:12vh 6vw;background:radial-gradient(circle at 20% 20%,var(--pink),transparent 55%),linear-gradient(160deg,var(--bg2),var(--bg) 60%,var(--bg2))}
+#v-panasea .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+#v-panasea .hero h1{font-size:clamp(48px,11vw,120px);font-style:italic;color:var(--accent)}
+#v-panasea .hero p{max-width:520px;margin:0 auto 1.6em;font-size:20px;color:var(--muted)}
+#v-panasea .hero{background:linear-gradient(rgba(43,6,20,.55),rgba(43,6,20,.55)),url("0b3012c9-26c6-4a3f-acb7-d5135ca2e04c.png") center/cover no-repeat}
+#v-panasea .hero h1,#v-panasea .hero .eyebrow,#v-panasea .hero p{color:#fff}
+#v-panasea section{padding:90px 6vw;max-width:1100px;margin:0 auto}
+#v-panasea h2{font-size:clamp(32px,5vw,52px)}
+#v-panasea .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px}
+#v-panasea .grid+.grid{margin-top:22px}
+#v-panasea .photo{aspect-ratio:4/3;border-radius:14px;display:flex;align-items:flex-end;padding:18px;color:#fff;font-style:italic;background:linear-gradient(160deg,#f4a7bd,#800020)}
+#v-panasea .photo.b{background:linear-gradient(200deg,#ffc9d9,#a3123a)}
+#v-panasea .photo.c{background:linear-gradient(120deg,#e87a9a,#4a0d24)}
+#v-panasea .story small,#v-panasea .num{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+#v-panasea .story small{display:block;margin-top:14px}
+#v-panasea .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+#v-panasea .tags span{font:12px system-ui,sans-serif;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+#v-panasea .alt{background:var(--bg2);max-width:none}
+#v-panasea .alt>div{max-width:1100px;margin:0 auto}
+#v-panasea .quote{font-size:clamp(24px,3.6vw,38px);font-style:italic;max-width:780px;color:var(--accent)}
+#v-panasea .about{display:grid;grid-template-columns:minmax(200px,320px) 1fr;gap:40px;align-items:center}
+#v-panasea .about .photo{aspect-ratio:4/5}
+#v-panasea .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+#v-panasea .card ul{padding-left:18px;margin:0;color:var(--muted);font-family:system-ui,sans-serif;font-size:14px}
+#v-panasea blockquote{margin:0;font-style:italic}
+#v-panasea blockquote cite{display:block;margin-top:10px;font:12px system-ui,sans-serif;letter-spacing:.1em;color:var(--accent);font-style:normal}
+#v-panasea .social{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+#v-panasea .social a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--accent)}
+#v-panasea .social a:hover{background:var(--accent);color:var(--bg)}
+#v-panasea .social svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#v-panasea #kontak{text-align:center}
+#v-panasea .long{max-width:760px;color:var(--muted);font-size:19px;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+#v-panasea .long p{margin:0 0 1.2em}
+#v-panasea footer{padding:40px 6vw;text-align:center;background:var(--accent);color:var(--bg);font:14px system-ui,sans-serif}
+.theme-pana .musik-box{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:10;display:flex;align-items:center;gap:10px}
+.theme-pana .musik,.theme-pana .musik-next{border-radius:50%;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(74,13,36,.35)}
+.theme-pana .musik{width:52px;height:52px;border:0;background:var(--accent);color:var(--bg)}
+.theme-pana .musik-next{width:42px;height:42px;background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.theme-pana .musik-next svg{width:18px;height:18px;fill:currentColor}
+.theme-pana .musik svg{width:22px;height:22px;fill:currentColor}
+.theme-pana .musik.on{animation:berdenyut 2s ease-in-out infinite}
 @keyframes berdenyut{50%{transform:scale(1.08)}}
-
-/* ===== TAMPILAN HP (layar 700px ke bawah) ===== */
-@media(max-width:700px){
-  html{scroll-padding-top:96px}
-  nav{flex-direction:column;gap:6px;padding:10px 5vw;text-align:center}
-  nav b{font-size:18px}
-  nav div{justify-content:center;gap:4px 16px}
-  nav a{padding:4px 2px}
-  .hero{min-height:80vh;min-height:80svh;padding:10vh 7vw}
-  .hero h1{font-size:clamp(36px,12vw,56px)}
-  .hero p{font-size:17px}
-  section{padding:56px 6vw}
-  .grid{gap:36px}
-  .grid+.grid{margin-top:36px}
-  .about{grid-template-columns:1fr;gap:24px}
-  .about .photo{width:100%;max-width:320px;margin:0 auto}
-  .long{font-size:17px}
-  .social{max-width:260px;margin-left:auto;margin-right:auto}
-}
+@media(max-width:700px){html{scroll-padding-top:96px}
+#v-panasea nav{flex-direction:column;gap:6px;padding:10px 5vw;text-align:center}
+#v-panasea nav b{font-size:18px}
+#v-panasea nav div{justify-content:center;gap:4px 16px}
+#v-panasea nav a{padding:4px 2px}
+#v-panasea .hero{min-height:80vh;min-height:80svh;padding:10vh 7vw}
+#v-panasea .hero h1{font-size:clamp(36px,12vw,56px)}
+#v-panasea .hero p{font-size:17px}
+#v-panasea section{padding:56px 6vw}
+#v-panasea .grid{gap:36px}
+#v-panasea .grid+.grid{margin-top:36px}
+#v-panasea .about{grid-template-columns:1fr;gap:24px}
+#v-panasea .about .photo{width:100%;max-width:320px;margin:0 auto}
+#v-panasea .long{font-size:17px}
+#v-panasea .social{max-width:260px;margin-left:auto;margin-right:auto}}
+/* ===== HALAMAN KEJUTAN (botol catatan) ===== */
+#v-botol{--pink:#d4608a;--pink-d:#7a2848;--green:#5c6b25;--green-d:#3f4a17;--cream:#fdf1ec}
+#v-botol *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html.snap{scroll-snap-type:y mandatory}
+html.lock{overflow:hidden}
+#v-botol{font-family:'Gaegu',cursive;color:var(--cream)}
+#v-botol .scene{position:relative;min-height:100vh;min-height:100dvh;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;padding:28px 20px 60px;overflow:hidden}
+#v-botol .scene[hidden]{display:none}
+#v-botol .scene>*:not(.drip){opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+#v-botol .scene.in>*{opacity:1;transform:none}
+#v-botol .scene.in>.envelope{transform:rotate(-6deg)}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+#v-botol #s1,#v-botol #s3{background:linear-gradient(var(--pink),#c24d79)}
+#v-botol #s2{background:var(--green)}
+#v-botol .drip{position:absolute;left:0;right:0;height:34px;pointer-events:none;z-index:5;
+ background:radial-gradient(circle at 20px 0,var(--c) 14px,transparent 15px) 0 0/40px 34px repeat-x,
+ radial-gradient(ellipse at 20px 14px,var(--c) 6px 12px,transparent 13px) 20px 0/60px 34px repeat-x}
+#v-botol .drip.top{top:0;--c:#9aa63a}
+#v-botol .drip.bot{bottom:0;transform:scaleY(-1);--c:#9aa63a}
+#v-botol h1,#v-botol h2{font-family:'Lora',serif;font-weight:400}
+#v-botol #s1{justify-content:center;text-align:center}
+#v-botol #s1 h1{font-size:2rem}
+#v-botol #s1 .sub{font-style:italic;font-family:'Lora',serif;margin-bottom:34px}
+#v-botol .envelope{position:relative;width:260px;height:170px;background:#6f7f2c;border-radius:6px;cursor:pointer;
+ box-shadow:0 14px 30px rgba(0,0,0,.25);transform:rotate(-6deg);transition:transform .4s}
+#v-botol .envelope:hover{transform:rotate(-3deg) scale(1.04)}
+#v-botol .envelope::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom right,transparent 49.5%,#566319 50%) 0 0/50% 100% no-repeat,
+ linear-gradient(to bottom left,transparent 49.5%,#566319 50%) 100% 0/50% 100% no-repeat;border-radius:6px}
+#v-botol .flap{position:absolute;top:0;left:0;width:100%;height:60%;background:#7d8f33;clip-path:polygon(0 0,100% 0,50% 100%);
+ transform-origin:top;transition:transform .6s}
+#v-botol .envelope.open .flap{transform:rotateX(180deg)}
+#v-botol .seal{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;
+ background:var(--pink);display:grid;place-items:center;z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.3);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.15)}}
+#v-botol .hint{margin-top:40px;font-size:1rem;opacity:.8}
+#v-botol #s2{padding-top:60px;justify-content:center}
+#v-botol .hbd{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+#v-botol .photo{position:relative;width:96px;height:96px;border-radius:50%;background:#f3c9a8 center/cover;border:3px solid var(--cream);display:grid;place-items:center;font-size:2.6rem}
+#v-botol .photo::before{content:"🎈";position:absolute;left:-26px;top:-6px;font-size:2rem}
+#v-botol .photo::after{content:"🎉";position:absolute;top:-34px;left:50%;transform:translateX(-50%);font-size:2.4rem}
+#v-botol .hbd h2{font-family:'Gaegu';font-weight:700;font-size:2.6rem;line-height:1;letter-spacing:2px}
+#v-botol .letter{max-width:520px;width:100%;font-size:1.15rem;line-height:1.5;white-space:pre-line;margin-bottom:26px}
+#v-botol .letter b{display:block;text-align:right;margin-top:14px}
+#v-botol .btn{font-family:'Gaegu';font-weight:700;font-size:1.1rem;background:var(--green);color:var(--cream);border:2px solid var(--cream);
+ border-radius:30px;padding:8px 22px;cursor:pointer;transition:transform .2s}
+#v-botol .btn:hover{transform:scale(1.07)}
+#v-botol #s2 .btn{background:var(--pink)}
+#v-botol #s3{text-align:center;padding-top:50px}
+#v-botol #s3 h1{font-size:1.8rem;color:#f7d9cf}
+#v-botol #s3 p{margin-bottom:14px;opacity:.9}
+#v-botol .bottle{position:relative;width:200px;height:300px;margin:10px 0 18px}
+#v-botol .cork{position:absolute;top:0;left:70px;width:60px;height:26px;background:var(--green-d);border-radius:6px;z-index:3}
+#v-botol .glass{position:absolute;inset:20px 0 0;background:rgba(255,255,255,.18);border:3px solid rgba(255,255,255,.55);
+ border-radius:60px 60px 40px 40px/80px 80px 40px 40px;overflow:hidden;
+ clip-path:polygon(33% 0,67% 0,67% 22%,100% 40%,100% 100%,0 100%,0 40%,33% 22%)}
+#v-botol .note{position:absolute;width:30px;height:42px;border-radius:3px;background:var(--green);border:2px solid var(--cream);
+ display:grid;place-items:center;font-size:.9rem;cursor:pointer;transition:left .9s cubic-bezier(.3,1.6,.5,1),top .9s cubic-bezier(.3,1.6,.5,1),transform .9s;z-index:2}
+#v-botol .note.light{background:#e9e4d0;color:var(--green-d)}
+#v-botol.shaking .bottle{animation:shake .6s}
+@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-9deg)}40%{transform:rotate(8deg)}60%{transform:rotate(-6deg)}80%{transform:rotate(5deg)}}
+#v-botol .modal{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;place-items:center;z-index:20;padding:20px}
+#v-botol .modal.show{display:grid}
+#v-botol .x{position:fixed;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:2px solid var(--cream);background:rgba(63,74,23,.92);color:var(--cream);font-size:20px;line-height:1;cursor:pointer;z-index:25}
+#v-botol .stack{display:flex;flex-direction:column;align-items:center;gap:14px;max-height:100%;overflow-y:auto;padding:10px}
+#v-botol #papers{display:flex;flex-direction:column;gap:12px;align-items:center}
+#v-botol .card{background:#fdf6ee;color:var(--green-d);width:min(300px,86vw);border-radius:4px;padding:14px 18px 8px;text-align:center;font-size:1.15rem;line-height:28px;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:out .9s cubic-bezier(.2,1.3,.4,1) backwards}
+@keyframes out{from{transform:translateY(160px) scale(.2) rotate(-40deg);opacity:0}to{transform:none;opacity:1}}
+#v-botol .card .btn{margin-top:14px}
+/* ===== TOMBOL PENGHUBUNG ===== */
+.link-btn{font:700 16px system-ui,sans-serif;padding:12px 26px;border-radius:999px;border:2px solid #fff;background:#800020;color:#fff;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3);margin-top:6px}
+.link-btn:hover{transform:scale(1.05)}
+body{margin:0}
+#v-botol .scene{padding-bottom:96px;height:100vh;height:100dvh;min-height:0;overflow-y:auto;scrollbar-width:none}
+#v-botol .scene::-webkit-scrollbar{display:none}
+#v-botol #s3{padding-top:44px}
+#v-botol .bottle{margin:4px 0 12px}
+html.snap,html.lock{scrollbar-width:none;scroll-padding-top:0}
+html.snap::-webkit-scrollbar,html.lock::-webkit-scrollbar{display:none}
+#v-botol .back{position:fixed;top:12px;left:12px;z-index:30;font-size:14px;padding:8px 16px;background:rgba(122,40,72,.92)}
 </style>
 </head>
-<body id="top">
+<body>
+
+<!-- ===== HALAMAN 1: kejutan (amplop, surat, botol) ===== -->
+<div id="v-botol">
+
+
+<!-- ====== SCENE 1: AMPLOP ====== -->
+<section class="scene in" id="s1">
+  <h1>i have something</h1>
+  <p class="sub">for you.</p>
+  <div class="envelope" id="env"><div class="flap"></div><div class="seal">💗</div></div>
+  <p class="hint">tap the envelope<br>to open</p>
+</section>
+
+<!-- ====== SCENE 2: SURAT ====== -->
+<section class="scene" id="s2" hidden>
+  <div class="drip top"></div><div class="drip bot"></div>
+  <div class="hbd">
+    <div class="photo" id="photo">🎂</div>
+    <h2>HAPPY<br>BIRTHDAY</h2>
+  </div>
+  <div class="letter" id="letter"></div>
+  <button class="btn" id="toNotes">lanjut 💌</button>
+</section>
+
+<!-- ====== SCENE 3: BOTOL CATATAN ====== -->
+<section class="scene" id="s3" hidden>
+  <div class="drip top"></div>
+  <h1>Little notes, just for you</h1>
+  <p>give it a little shake, or tap them one by one.</p>
+  <div class="bottle" id="bottle"><div class="cork"></div><div class="glass" id="glass"></div></div>
+  <button class="btn" id="shake">Shake it!</button>
+  <button class="btn" data-go="panasea" type="button" style="margin-top:14px">Lanjut ke halaman utama →</button>
+</section>
+
+<div class="modal" id="modal"><button class="x" id="closeX" type="button" aria-label="Tutup">✕</button><div class="stack"><div id="papers"></div><button class="btn" id="again">Shake again!</button></div></div>
+
+
+</div>
+
+<!-- ===== HALAMAN 2: halaman utama ===== -->
+<div id="v-panasea" class="theme-pana" hidden>
+
 <nav><b>Happy Birthday My Panasea</b><div><a href="#proyek">Momen</a><a href="#tentang">About You</a><a href="#perjalanan">For You</a><a href="#kontak">Panjolo</a></div></nav>
 
 <header class="hero" id="hero"><div>
@@ -96,26 +213,26 @@ footer{padding:40px 6vw;text-align:center;background:var(--accent);color:var(--b
 
 <section id="proyek">
 <div class="eyebrow">Our Moments</div>
-<h2>Tiga proyek yang paling saya banggakan</h2>
+<h2>MY PANASEA</h2>
 <div class="grid">
-<div class="story"><div class="photo" style="background:url('1.jpg') center/cover no-repeat"></div><small>Proyek 01 · 2026</small><h3>Judul Proyek Pertama</h3><p>Jelaskan singkat masalahnya, peran Anda, dan hasil akhirnya dalam dua atau tiga kalimat.</p><div class="tags"><span>Riset</span><span>Desain</span></div></div>
-<div class="story"><div class="photo b" style="background:url('1.jpg') center/cover no-repeat"></div><small>Proyek 02 · 2025</small><h3>Judul Proyek Kedua</h3><p>Ceritakan proses yang Anda lalui dan apa yang Anda pelajari dari proyek ini.</p><div class="tags"><span>Tim</span><span>Presentasi</span></div></div>
-<div class="story"><div class="photo c" style="background:url('1.jpg') center/cover no-repeat"></div><small>Proyek 03 · 2025</small><h3>Judul Proyek Ketiga</h3><p>Tambahkan tautan atau hasil nyata, misalnya jumlah pengguna, penghargaan, atau umpan balik.</p><div class="tags"><span>Mandiri</span><span>Tulisan</span></div></div>
+<div class="story"><div class="photo" style="background:url('1.jpeg') center/cover no-repeat"></div><h3>My Fav Bunda n Child</h3><p>Meskipun aku ga pernah ketemu bunda langsung, aku tau bunda itu ortu yang hebat yang udah lahirin kamu kedunia ini. Terimakasih bunda</p></div>
+<div class="story"><div class="photo b" style="background:url('2.jpeg') center/cover no-repeat"></div>prk.coff<h3></h3><p>Aku terus datang kesini. aku pikir ini diPadang karna kamu pernah bilang mau ke Padang ke aku. Waktu temen ku ngajak kesini terus liatin foto tempatnya aku langsung ke inget kamu pernah mirror disini, ini jadi tempat nongkrong rutin ku</p></div>
+<div class="story"><div class="photo c" style="background:url('3.jpeg') center/cover no-repeat"></div><h3>Ur Fav Makeup</h3><p>Maybe? aku cuman nebak, karna kamu bilang suka look makeupnya dan kamu sempet beberapa kali make foto ini kan. Btw aku juga suka look makeupnya CANTIK. </p></div>
 </div>
 <div class="grid">
-<div class="story"><div class="photo" style="background:url('1.jpg') center/cover no-repeat"></div><small>Proyek 01 · 2026</small><h3>Judul Proyek Pertama</h3><p>Jelaskan singkat masalahnya, peran Anda, dan hasil akhirnya dalam dua atau tiga kalimat.</p><div class="tags"><span>Riset</span><span>Desain</span></div></div>
-<div class="story"><div class="photo b" style="background:url('1.jpg') center/cover no-repeat"></div><small>Proyek 02 · 2025</small><h3>Judul Proyek Kedua</h3><p>Ceritakan proses yang Anda lalui dan apa yang Anda pelajari dari proyek ini.</p><div class="tags"><span>Tim</span><span>Presentasi</span></div></div>
-<div class="story"><div class="photo c" style="background:url('1.jpg') center/cover no-repeat"></div><small>Proyek 03 · 2025</small><h3>Judul Proyek Ketiga</h3><p>Tambahkan tautan atau hasil nyata, misalnya jumlah pengguna, penghargaan, atau umpan balik.</p><div class="tags"><span>Mandiri</span><span>Tulisan</span></div></div>
+<div class="story"><div class="photo" style="background:url('4.jpeg') center/cover no-repeat"></div><h3>Ur Plan Trend</h3><p>Kampu pernah bilang mau buat trend ini, akhirnya kebuat juga yaa. tapi kamu aga tirus disini but ur eyes are so pretty, u okayy?? apapun itu sakitmu semoga cepat sembuh yaaa.</p></div>
+<div class="story"><div class="photo b" style="background:url('5.jpeg') center/cover no-repeat"></div><h3>Pashmina</h3><p>Aku suka banget kamu pake ini, entah apa tujuan mu pake ini. Gimanapun pakaian mu jika itu kamu aku akan suka, ga perlu menyesuaikan diri sesuai pasangan mu. Intinya yang penting itu kamu dan kamu. but u so beautiful in this picture</p></div>
+<div class="story"><div class="photo c" style="background:url('8.jpeg') center/cover no-repeat"></div><h3>Ur Fav Color</h3><p>Gaperlu aku harus jelasin tentang foto ini, semua kejadian dihari itu berkesan dan aku happy liat kamu happy.</p></div>
 </div>
 </section>
 
 <section class="alt" id="tentang"><div>
-<div class="eyebrow">Tentang saya</div>
+<div class="eyebrow">About You</div>
 <div class="about">
-<div class="photo" style="background:url('1.jpg') center/cover no-repeat"></div>
+<div class="photo" style="background:url('6.jpeg') center/cover no-repeat"></div>
 <div>
-<p class="quote">Saya percaya karya terbaik lahir dari rasa ingin tahu dan kerja yang dilakukan dengan sabar.</p>
-<p style="color:var(--muted)">Tulis perkenalan singkat: siapa Anda, apa yang sedang Anda pelajari atau kerjakan, dan apa yang Anda cari saat ini.</p>
+<p class="quote">Happy Birthday Anak Kesayangan Bunda</p>
+<p style="color:var(--muted)">Happy birthdayy! cie yang udah kepala dua. Semoga di usia kepala dua ini kamu selalu dikelilingi hal-hal baik, dimudahkan semua urusannya, dan ketemu sama kebahagiaan yang kamu cari. Wish you all the best.</p>
 </div></div>
 </div></section>
 
@@ -123,40 +240,49 @@ footer{padding:40px 6vw;text-align:center;background:var(--accent);color:var(--b
 <div class="eyebrow">For You</div>
 <h2>Hallo Ica</h2>
 <div class="long">
-<p>Tulis perjalanan Anda sebagai cerita yang mengalir. Mulailah dari latar belakang pendidikan: di mana Anda belajar, jurusan yang diambil, dan apa yang membuat Anda tertarik pada bidang ini.</p>
-<p>Lanjutkan dengan pengalaman yang membentuk Anda, misalnya organisasi, magang, proyek, atau pekerjaan. Ceritakan peran Anda, tantangan yang dihadapi, dan apa yang Anda pelajari dari setiap tahap.</p>
-<p>Akhiri dengan arah yang ingin Anda tuju: hal yang sedang Anda dalami sekarang dan kesempatan seperti apa yang Anda cari ke depan.</p>
+<p>Happy Birthday</p>
+<p>Terimakasih telah telah hadir didunia ini, terimakasih karna pernah menjadi warna di saat dunia ini tak berwarna, terimakasih karna sudah menjadi sosok wanita kuat seperti bunda mu, terimakasih sudah bertahan sampai sejauh ini, terimakasih karna telah menjadi cinta sesat. Kamu wanita hebat dan kuat sampai titik ini di saat dunia mu hancur. Tetaplah menjadi bunga yang bermekaran di padang rumput yang luas ini. 
+Berbahagialah panasea ku kamu pantas mendapatkan itu. Aku hanya orang asing yang sempat singgah di kehidupan mu. Aku adalah kesalahan yang pernah kamu pilih di hidupmu. Aku terus berharap dimana hari kita dekat tidak pernah terjadi. Bagaimana pun kamu perlakukan aku dan rasa sakit yang kamu berikan aku terima semuanya dengan hati yang ikhlas mengingat semua kebaikan yang pernah kamu berikan kepada ku. Aku harap semua itu memang cinta yang nyata dan tulus seperti aku memberi cinta dan kasih sayang kepada mu. Dihari ulang tahun mu aku berharap kamu menemukan cinta dan kasih sayang yang kamu cari selama ini. Aku tutup semua rasa ku dihari ini.</p>
+<p>Berbahagia lah Panasea ku Cheysia Desta Indah.</p>
 </div>
 </section>
 
 <section class="alt"><div>
-<div class="eyebrow">Keahlian</div>
+<div class="eyebrow">literature</div>
 <div class="grid" style="margin-top:20px">
-<div class="card"><h3>Keahlian utama</h3><ul><li>Keahlian pertama</li><li>Keahlian kedua</li><li>Keahlian ketiga</li></ul></div>
-<div class="card"><h3>Alat & perangkat</h3><ul><li>Alat pertama</li><li>Alat kedua</li><li>Alat ketiga</li></ul></div>
-<div class="card"><h3>Bahasa</h3><ul><li>Bahasa Indonesia</li><li>Bahasa Inggris</li></ul></div>
+<div class="card"><h3>I Love You, I'm Sorry</h3>
+<p>in literature : "kamu adalah sakit yang tidak bisa aku benci, dan kamu adalah luka yang ingin aku peluk berkali-kali"</p>
 </div>
-<div class="grid" style="margin-top:44px">
-<blockquote>“Tulis kutipan atau testimoni dari dosen, rekan, atau klien di sini.”<cite>Nama · Jabatan</cite></blockquote>
-<blockquote>“Satu kalimat yang menggambarkan cara kerja Anda dari sudut pandang orang lain.”<cite>Nama · Jabatan</cite></blockquote>
-</div></div></section>
-
-<section id="kontak">
-<div class="eyebrow">Kontak</div>
-<h2>Hubungi Saya</h2>
-<div class="social">
-<a href="tel:+620000000000" aria-label="Telepon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
-<a href="mailto:email@contoh.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
-<a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-<a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
-<a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-<a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
-<a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+<div class="card"><h3>I Love You, But I'm Letting Go</h3>
+<p>in literature : "bahkan mataku tak berhenti mencari sosokmu ditengah keramaian, padahal aku tau kita tidak akan pernah bertemu lagi"</p>
+</div>
+<div class="card"><h3>Kangen</h3>
+<p>in literature : "aku melihatmu dimana-mana kecuali disisiku"</p>
+</div>
 </div>
 </section>
 
-<footer>Happy Birthday Icaa from Panno</footer>
+<section id="kontak">
+<div class="eyebrow">Sosmed dan Server Orang Ganteng</div>
+<h2>Buka Blocknya Pliss</h2>
+<div class="social">
+<a href="https://wa.me/628" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a>
+<a href="https://whatsapp.com/channel/KODE-SALURAN-ANDA" target="_blank" rel="noopener" aria-label="Saluran WhatsApp" title="Saluran WhatsApp"><svg class="solid" viewBox="0 0 24 24"><path d="M18 11v2h4v-2h-4zm-2 6.61c.96.71 2.21 1.65 3.2 2.39.4-.53.8-1.07 1.2-1.6-.99-.74-2.24-1.68-3.2-2.4-.4.54-.8 1.08-1.2 1.61zM20.4 5.6c-.4-.53-.8-1.07-1.2-1.6-.99.74-2.24 1.68-3.2 2.4.4.53.8 1.07 1.2 1.6.96-.72 2.21-1.65 3.2-2.4zM4 9c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h1v4h2v-4h1l5 3V6L8 9H4zm11.5 3c0-1.33-.58-2.53-1.5-3.35v6.69c.92-.81 1.5-2.01 1.5-3.34z"/></svg></a>
+<a href="https://www.instagram.com/gevnnoo?fqnt=OTZnMGFrbjI1anZu&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+<a href="https://www.tiktok.com/@geopnno?_r=1&_t=ZS-9BrPVJkkQQG" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M21 7.917v4.034a9.948 9.948 0 0 1-5-1.951v4.5a6.5 6.5 0 1 1-8-6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></svg></a>
+<a href="mailto:gantenkpano46@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+<a href="https://discord.com/users/ozitadori" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24"><path d="M8 12a1 1 0 1 0 2 0a1 1 0 0 0-2 0"/><path d="M14 12a1 1 0 1 0 2 0a1 1 0 0 0-2 0"/><path d="M8.5 17c0 1-1.356 3-1.832 3c-1.429 0-2.698-1.667-3.333-3c-.635-1.667-.476-5.833 1.428-11.5c1.388-1.015 2.782-1.34 4.237-1.5l.975 1.923a11.913 11.913 0 0 1 4.053 0l.972-1.923c1.5.16 3.043.485 4.5 1.5c2 5.667 2.167 9.833 1.5 11.5c-.667 1.333-2 3-3.5 3c-.5 0-2-2-2-3"/><path d="M7 16.5c3.5 1 6.5 1 10 0"/></svg></a>
+<a href="https://discord.gg/FVjMGU9pN" title="Server Discord" target="_blank" rel="noopener" aria-label="Server Discord"><svg class="solid" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a>
+</div>
+</section>
 
+<footer>From Panno | OKT-DES</footer>
+
+
+</div>
+
+<!-- ===== MUSIK (tetap menyala di kedua halaman) ===== -->
+<div id="musik-wrap" class="theme-pana">
 <!-- MUSIK: daftar lagu ada di baris "var lagu" pada skrip di bawah.
      Simpan file lagu di folder yang sama dengan file HTML ini. -->
 <audio id="musik" preload="none"></audio>
@@ -167,7 +293,12 @@ footer{padding:40px 6vw;text-align:center;background:var(--accent);color:var(--b
 <svg id="ikonPause" viewBox="0 0 24 24" style="display:none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
 </button>
 </div>
+
+</div>
+
 <script>
+(function(){
+
 (function(){
   var lagu=['Panasea.mp3','music.mp3'];   // ganti dengan nama file lagu Anda
   var i=0,
@@ -187,6 +318,97 @@ footer{padding:40px 6vw;text-align:center;background:var(--accent);color:var(--b
   n.addEventListener('click',berikut);
   a.addEventListener('ended',berikut);
 })();
+
+})();
+(function(){
+
+/* ============ UBAH BAGIAN INI ============ */
+const CONFIG = {
+  nama: "Sayang",
+  pengirim: "someone who's glad you exist",
+  foto: "",   // isi dengan nama file foto, mis. "foto.jpg" (kosongkan untuk emoji)
+  surat: `Dear you,
+
+Happy birthday! Hari ini aku mau bilang terima kasih karena kamu sudah lahir ke dunia ini.
+
+Semoga di umur yang baru ini, kamu selalu sehat, bahagia, dan dikelilingi orang-orang yang sayang sama kamu.
+
+Thank you for being you. Jangan pernah berubah jadi orang lain buat siapa pun, ya.`,
+  catatan: [   // hanya 3 kalimat; tiap shake satu kertas keluar secara acak
+    "I wish every day brings you so much happiness as you bring into my life.",
+    "You are loved more than you know. Jangan lupa istirahat ya.",
+    "Semoga semua doamu terkabul tahun ini. Peluk jauh dariku!"
+  ]
+};
+/* ========================================= */
+
+const $ = id => document.getElementById(id);
+const go = id => { const el = $(id); el.hidden = false; document.documentElement.classList.remove('lock');document.documentElement.classList.add('snap');
+  requestAnimationFrame(() => { el.scrollIntoView({behavior:'smooth'}); setTimeout(() => el.classList.add('in'), 250); }); };
+
+$('letter').innerHTML = CONFIG.surat.replace(/</g,'&lt;') + `<b>With love,<br>${CONFIG.pengirim}</b>`;
+if (CONFIG.foto) { $('photo').style.backgroundImage = `url(${CONFIG.foto})`; $('photo').textContent = ''; }
+
+$('env').onclick = () => { $('env').classList.add('open'); setTimeout(() => go('s2'), 800); };
+$('toNotes').onclick = () => { go('s3'); placeNotes(); };
+
+/* Botol catatan */
+const JUMLAH_KERTAS = 14; // jumlah kertas yang terlihat di dalam botol
+const notes = [];
+function build() {
+  const g = $('glass');
+  Array.from({length: JUMLAH_KERTAS}).forEach((_, i) => {
+    const n = document.createElement('div');
+    n.className = 'note' + (i % 2 ? ' light' : '');
+    n.textContent = ['♡','✿','★'][i % 3];
+    n.onclick = shake;
+    g.appendChild(n); notes.push(n);
+  });
+}
+function placeNotes() {
+  notes.forEach(n => {
+    n.style.left = (Math.random() * 130 + 8) + 'px';
+    n.style.top = (Math.random() * 60 + 190) + 'px';
+    n.style.transform = `rotate(${Math.random() * 60 - 30}deg)`;
+  });
+}
+function shake() {
+  $('v-botol').classList.add('shaking');
+  notes.forEach(n => {
+    n.style.left = (Math.random() * 130 + 8) + 'px';
+    n.style.top = (Math.random() * 190 + 70) + 'px';
+    n.style.transform = `rotate(${Math.random() * 180 - 90}deg)`;
+  });
+  setTimeout(() => { $('v-botol').classList.remove('shaking'); placeNotes();
+    openNotes(); }, 750);
+}
+function pick3() /* kini 1 kertas acak */ { const a = [...CONFIG.catatan]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, 1); }
+function openNotes() {
+  $('papers').innerHTML = '';
+  pick3().forEach((t, i) => {
+    const c = document.createElement('div'); c.className = 'card'; c.textContent = t;
+    c.style.animationDelay = (i * 0.25) + 's'; c.style.rotate = '-2deg';
+    $('papers').appendChild(c);
+  });
+  $('modal').classList.add('show');
+}
+$('shake').onclick = shake;
+$('closeX').onclick = () => $('modal').classList.remove('show');
+$('again').onclick = () => { $('modal').classList.remove('show'); shake(); };
+$('modal').onclick = e => { if (e.target === $('modal')) $('modal').classList.remove('show'); };
+build();
+
+})();
+function setView(v){
+  var h=document.documentElement,opened=!document.getElementById('s2').hidden;
+  document.getElementById('v-panasea').hidden=v!=='panasea';
+  document.getElementById('v-botol').hidden=v!=='botol';
+  h.classList.toggle('snap',v==='botol'&&opened);
+  h.classList.toggle('lock',v==='botol'&&!opened);
+  window.scrollTo({top:0,behavior:'instant'});
+}
+document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();setView(b.dataset.go);});});
+setView('botol');
 </script>
 </body>
 </html>
