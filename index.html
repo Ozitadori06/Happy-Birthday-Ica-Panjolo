@@ -12,6 +12,11 @@
 .theme-pana[data-theme="dark"]{color-scheme:dark;--bg:#2b0614;--bg2:#3d0a1e;--ink:#ffe3ec;--muted:#f1b4c8;--accent:#f4a7bd;--pink:#800020;--card:#4a0d24;--line:rgba(244,167,189,.25)}
 .theme-pana *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+html.snap{scroll-snap-type:y mandatory}
+html.lock{overflow:hidden}
+html.snap,html.lock{scrollbar-width:none;scroll-padding-top:0}
+html.snap::-webkit-scrollbar,html.lock::-webkit-scrollbar{display:none}
+body{margin:0}
 #v-panasea{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.7;overflow-wrap:break-word}
 #v-panasea h1,#v-panasea h2,#v-panasea h3{font-weight:400;line-height:1.15;margin:0 0 .5em}
 #v-panasea a{color:inherit}
@@ -20,10 +25,11 @@ html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100
 #v-panasea nav div{display:flex;gap:18px;flex-wrap:wrap}
 #v-panasea nav a{text-decoration:none;opacity:.85}
 #v-panasea nav a:hover{opacity:1;color:var(--accent)}
-#v-panasea .hero{min-height:88vh;min-height:88svh;display:grid;place-items:center;text-align:center;padding:12vh 6vw;background:radial-gradient(circle at 20% 20%,var(--pink),transparent 55%),linear-gradient(160deg,var(--bg2),var(--bg) 60%,var(--bg2))}
+#v-panasea .hero{min-height:88vh;min-height:88svh;display:grid;place-items:center;text-align:center;padding:12vh 6vw}
 #v-panasea .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
 #v-panasea .hero h1{font-size:clamp(48px,11vw,120px);font-style:italic;color:var(--accent)}
 #v-panasea .hero p{max-width:520px;margin:0 auto 1.6em;font-size:20px;color:var(--muted)}
+/* FOTO BERANDA: ganti nama file gambar di bawah dengan foto Anda */
 #v-panasea .hero{background:linear-gradient(rgba(43,6,20,.55),rgba(43,6,20,.55)),url("0b3012c9-26c6-4a3f-acb7-d5135ca2e04c.png") center/cover no-repeat}
 #v-panasea .hero h1,#v-panasea .hero .eyebrow,#v-panasea .hero p{color:#fff}
 #v-panasea section{padding:90px 6vw;max-width:1100px;margin:0 auto}
@@ -33,19 +39,12 @@ html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100
 #v-panasea .photo{aspect-ratio:4/3;border-radius:14px;display:flex;align-items:flex-end;padding:18px;color:#fff;font-style:italic;background:linear-gradient(160deg,#f4a7bd,#800020)}
 #v-panasea .photo.b{background:linear-gradient(200deg,#ffc9d9,#a3123a)}
 #v-panasea .photo.c{background:linear-gradient(120deg,#e87a9a,#4a0d24)}
-#v-panasea .story small,#v-panasea .num{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
-#v-panasea .story small{display:block;margin-top:14px}
-#v-panasea .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-#v-panasea .tags span{font:12px system-ui,sans-serif;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
 #v-panasea .alt{background:var(--bg2);max-width:none}
 #v-panasea .alt>div{max-width:1100px;margin:0 auto}
 #v-panasea .quote{font-size:clamp(24px,3.6vw,38px);font-style:italic;max-width:780px;color:var(--accent)}
 #v-panasea .about{display:grid;grid-template-columns:minmax(200px,320px) 1fr;gap:40px;align-items:center}
 #v-panasea .about .photo{aspect-ratio:4/5}
 #v-panasea .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
-#v-panasea .card ul{padding-left:18px;margin:0;color:var(--muted);font-family:system-ui,sans-serif;font-size:14px}
-#v-panasea blockquote{margin:0;font-style:italic}
-#v-panasea blockquote cite{display:block;margin-top:10px;font:12px system-ui,sans-serif;letter-spacing:.1em;color:var(--accent);font-style:normal}
 #v-panasea .social{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}
 #v-panasea .social a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--accent)}
 #v-panasea .social a:hover{background:var(--accent);color:var(--bg)}
@@ -80,16 +79,13 @@ html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100
 /* ===== HALAMAN KEJUTAN (botol catatan) ===== */
 #v-botol{--pink:#d4608a;--pink-d:#7a2848;--green:#5c6b25;--green-d:#3f4a17;--cream:#fdf1ec}
 #v-botol *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-html.snap{scroll-snap-type:y mandatory}
-html.lock{overflow:hidden}
 #v-botol{font-family:'Gaegu',cursive;color:var(--cream)}
-#v-botol .scene{position:relative;min-height:100vh;min-height:100dvh;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;padding:28px 20px 60px;overflow:hidden}
+#v-botol .scene{position:relative;scroll-snap-align:start;height:100vh;height:100dvh;overflow:hidden}
+#v-botol .inner{height:100%;display:flex;flex-direction:column;align-items:center;padding:28px 20px 96px;overflow-x:hidden;overflow-y:auto;scrollbar-width:none}
+#v-botol .inner::-webkit-scrollbar{display:none}
 #v-botol .scene[hidden]{display:none}
 #v-botol .scene>*:not(.drip){opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
 #v-botol .scene.in>*{opacity:1;transform:none}
-#v-botol .scene.in>.envelope{transform:rotate(-6deg)}
-@keyframes fade{from{opacity:0}to{opacity:1}}
 #v-botol #s1,#v-botol #s3{background:linear-gradient(var(--pink),#c24d79)}
 #v-botol #s2{background:var(--green)}
 #v-botol .drip{position:absolute;left:0;right:0;height:34px;pointer-events:none;z-index:5;
@@ -98,7 +94,7 @@ html.lock{overflow:hidden}
 #v-botol .drip.top{top:0;--c:#9aa63a}
 #v-botol .drip.bot{bottom:0;transform:scaleY(-1);--c:#9aa63a}
 #v-botol h1,#v-botol h2{font-family:'Lora',serif;font-weight:400}
-#v-botol #s1{justify-content:center;text-align:center}
+#v-botol #s1{text-align:center}
 #v-botol #s1 h1{font-size:2rem}
 #v-botol #s1 .sub{font-style:italic;font-family:'Lora',serif;margin-bottom:34px}
 #v-botol .envelope{position:relative;width:260px;height:170px;background:#6f7f2c;border-radius:6px;cursor:pointer;
@@ -113,7 +109,10 @@ html.lock{overflow:hidden}
  background:var(--pink);display:grid;place-items:center;z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.3);animation:pulse 1.4s infinite}
 @keyframes pulse{50%{transform:translate(-50%,-50%) scale(1.15)}}
 #v-botol .hint{margin-top:40px;font-size:1rem;opacity:.8}
-#v-botol #s2{padding-top:60px;justify-content:center}
+#v-botol #s2 .inner{padding-top:60px}
+/* tengahkan isi, tapi tetap bisa di-scroll dari atas jika isinya panjang */
+#v-botol #s1 .inner>h1,#v-botol #s2 .inner>.hbd{margin-top:auto}
+#v-botol #s1 .inner>.hint,#v-botol #s2 .inner>#toNotes{margin-bottom:auto}
 #v-botol .hbd{display:flex;align-items:center;gap:14px;margin-bottom:20px}
 #v-botol .photo{position:relative;width:96px;height:96px;border-radius:50%;background:#f3c9a8 center/cover;border:3px solid var(--cream);display:grid;place-items:center;font-size:2.6rem}
 #v-botol .photo::before{content:"🎈";position:absolute;left:-26px;top:-6px;font-size:2rem}
@@ -125,10 +124,11 @@ html.lock{overflow:hidden}
  border-radius:30px;padding:8px 22px;cursor:pointer;transition:transform .2s}
 #v-botol .btn:hover{transform:scale(1.07)}
 #v-botol #s2 .btn{background:var(--pink)}
-#v-botol #s3{text-align:center;padding-top:50px}
+#v-botol #s3{text-align:center}
+#v-botol #s3 .inner{padding-top:44px}
 #v-botol #s3 h1{font-size:1.8rem;color:#f7d9cf}
 #v-botol #s3 p{margin-bottom:14px;opacity:.9}
-#v-botol .bottle{position:relative;width:200px;height:300px;margin:10px 0 18px}
+#v-botol .bottle{position:relative;width:200px;height:300px;margin:4px 0 12px}
 #v-botol .cork{position:absolute;top:0;left:70px;width:60px;height:26px;background:var(--green-d);border-radius:6px;z-index:3}
 #v-botol .glass{position:absolute;inset:20px 0 0;background:rgba(255,255,255,.18);border:3px solid rgba(255,255,255,.55);
  border-radius:60px 60px 40px 40px/80px 80px 40px 40px;overflow:hidden;
@@ -140,23 +140,14 @@ html.lock{overflow:hidden}
 @keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-9deg)}40%{transform:rotate(8deg)}60%{transform:rotate(-6deg)}80%{transform:rotate(5deg)}}
 #v-botol .modal{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;place-items:center;z-index:20;padding:20px}
 #v-botol .modal.show{display:grid}
-#v-botol .x{position:fixed;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:2px solid var(--cream);background:rgba(63,74,23,.92);color:var(--cream);font-size:20px;line-height:1;cursor:pointer;z-index:25}
-#v-botol .stack{display:flex;flex-direction:column;align-items:center;gap:14px;max-height:100%;overflow-y:auto;padding:10px}
+#v-botol .x{position:absolute;top:-16px;right:-16px;width:36px;height:36px;border-radius:50%;border:2px solid var(--cream);background:rgba(63,74,23,.92);color:var(--cream);font-size:20px;line-height:1;cursor:pointer;z-index:2}
+#v-botol .stack{display:flex;flex-direction:column;align-items:center;gap:14px;max-height:100%;overflow-y:auto;padding:24px}
 #v-botol #papers{display:flex;flex-direction:column;gap:12px;align-items:center}
-#v-botol .card{background:#fdf6ee;color:var(--green-d);width:min(300px,86vw);border-radius:4px;padding:14px 18px 8px;text-align:center;font-size:1.15rem;line-height:28px;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:out .9s cubic-bezier(.2,1.3,.4,1) backwards}
+#v-botol .card{position:relative;background:#fdf6ee;color:var(--green-d);width:min(300px,86vw);border-radius:4px;padding:14px 18px 8px;text-align:center;font-size:1.15rem;line-height:28px;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:out .9s cubic-bezier(.2,1.3,.4,1) backwards}
 @keyframes out{from{transform:translateY(160px) scale(.2) rotate(-40deg);opacity:0}to{transform:none;opacity:1}}
-#v-botol .card .btn{margin-top:14px}
 /* ===== TOMBOL PENGHUBUNG ===== */
 .link-btn{font:700 16px system-ui,sans-serif;padding:12px 26px;border-radius:999px;border:2px solid #fff;background:#800020;color:#fff;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3);margin-top:6px}
 .link-btn:hover{transform:scale(1.05)}
-body{margin:0}
-#v-botol .scene{padding-bottom:96px;height:100vh;height:100dvh;min-height:0;overflow-y:auto;scrollbar-width:none}
-#v-botol .scene::-webkit-scrollbar{display:none}
-#v-botol #s3{padding-top:44px}
-#v-botol .bottle{margin:4px 0 12px}
-html.snap,html.lock{scrollbar-width:none;scroll-padding-top:0}
-html.snap::-webkit-scrollbar,html.lock::-webkit-scrollbar{display:none}
-#v-botol .back{position:fixed;top:12px;left:12px;z-index:30;font-size:14px;padding:8px 16px;background:rgba(122,40,72,.92)}
 </style>
 </head>
 <body>
@@ -164,38 +155,42 @@ html.snap::-webkit-scrollbar,html.lock::-webkit-scrollbar{display:none}
 <!-- ===== HALAMAN 1: kejutan (amplop, surat, botol) ===== -->
 <div id="v-botol">
 
-
 <!-- ====== SCENE 1: AMPLOP ====== -->
 <section class="scene in" id="s1">
+<div class="inner">
   <h1>i have something</h1>
   <p class="sub">for you.</p>
   <div class="envelope" id="env"><div class="flap"></div><div class="seal">💗</div></div>
   <p class="hint">tap the envelope<br>to open</p>
+</div>
 </section>
 
 <!-- ====== SCENE 2: SURAT ====== -->
 <section class="scene" id="s2" hidden>
   <div class="drip top"></div><div class="drip bot"></div>
+<div class="inner">
   <div class="hbd">
     <div class="photo" id="photo">🎂</div>
     <h2>HAPPY<br>BIRTHDAY</h2>
   </div>
   <div class="letter" id="letter"></div>
   <button class="btn" id="toNotes">lanjut 💌</button>
+</div>
 </section>
 
 <!-- ====== SCENE 3: BOTOL CATATAN ====== -->
 <section class="scene" id="s3" hidden>
   <div class="drip top"></div>
+<div class="inner">
   <h1>Little notes, just for you</h1>
   <p>give it a little shake, or tap them one by one.</p>
   <div class="bottle" id="bottle"><div class="cork"></div><div class="glass" id="glass"></div></div>
   <button class="btn" id="shake">Shake it!</button>
   <button class="btn" data-go="panasea" type="button" style="margin-top:14px">Lanjut ke halaman utama →</button>
+</div>
 </section>
 
-<div class="modal" id="modal"><button class="x" id="closeX" type="button" aria-label="Tutup">✕</button><div class="stack"><div id="papers"></div><button class="btn" id="again">Shake again!</button></div></div>
-
+<div class="modal" id="modal"><div class="stack"><div id="papers"></div><button class="btn" id="again">Shake again!</button></div></div>
 
 </div>
 
@@ -278,7 +273,6 @@ Berbahagialah panasea ku kamu pantas mendapatkan itu. Aku hanya orang asing yang
 
 <footer>From Panno | OKT-DES</footer>
 
-
 </div>
 
 <!-- ===== MUSIK (tetap menyala di kedua halaman) ===== -->
@@ -298,8 +292,6 @@ Berbahagialah panasea ku kamu pantas mendapatkan itu. Aku hanya orang asing yang
 
 <script>
 (function(){
-
-(function(){
   var lagu=['Panasea.mp3','music.mp3'];   // ganti dengan nama file lagu Anda
   var i=0,
       a=document.getElementById('musik'),b=document.getElementById('musikBtn'),
@@ -318,26 +310,24 @@ Berbahagialah panasea ku kamu pantas mendapatkan itu. Aku hanya orang asing yang
   n.addEventListener('click',berikut);
   a.addEventListener('ended',berikut);
 })();
-
-})();
 (function(){
 
 /* ============ UBAH BAGIAN INI ============ */
 const CONFIG = {
-  nama: "Sayang",
   pengirim: "someone who's glad you exist",
   foto: "",   // isi dengan nama file foto, mis. "foto.jpg" (kosongkan untuk emoji)
-  surat: `Dear you,
+  surat: `Selamat Ulang Tahun yaaa Icaa Panjolooo,
 
-Happy birthday! Hari ini aku mau bilang terima kasih karena kamu sudah lahir ke dunia ini.
+Cieee udah kepala dua, kamu masi inget kan kepala dua itu apa? 
+iyaa itu umur 20an dan sekarang kamu genap umur 20 tahun. Wish you all the best yaaa..
 
-Semoga di umur yang baru ini, kamu selalu sehat, bahagia, dan dikelilingi orang-orang yang sayang sama kamu.
-
+Aku terus berdoa nasi mu selalu hangat, kesehatan mu selalu membaik, rezeki mu juga selalu lancar. Dimana pun kamu sekarang dan bersama siapapun kamu semoga kamu selalu dilindungii yaa. Semoga pikiran mu semakin dewasa, wawasan mu semakin luas, dan hidup mu selalu baikk. Semoga dan semoga apapun itu keinginan mu dan apapun mimpi mu lalu cita-citamu semuanya dapat terwujuddd yaaa icaaa. Aku juga ga lupa buat doain bunda dan orang-orang disekelilingmu. Aku minta maaf yaa kamu harus ketemu sama orang kaya aku. Terlepas dari semua prilaku buruk ku ke kamu jauh dari itu semua aku cuman orang yang takut kehilangan kamu, aku cuman orang biasa yang ga luput dari kesalahan dan terlepas dari itu semua aku bener-bener sayanggggg banget sama kamu bahkan saat kita ga komunikasi sekali pun. Maaf yaa aku belum bisa lupain kamu aku sendiri juga gatau kenapa, aku pikir ini cuman perasaan sesaat dan lama-lama aku terbiasa dan bisa lanjutin hidup atau nyari pasangan. Nyatanya aku salah icaa aku masi stuck disini, rasaku masi sama meskipun rasamu sudah berbeda. Aku masi terus liat kebelakang, liat kenangan kita, mastiin kamu baik-baik aja, nanyain kamu ke orang-orang, dan juga aku terus ke tempat dimana kamu pernah pergi dan up disosmed mu. Apapun itu aku masi belum bisa keluar dari semua bayangan mu. Kamu masi terus  dihati akuu icaa, tapi aku sadar itu semua gabakal ngerubah apapun, mau seberusaha apapun aku jika emang hatimu bukan tertuju buat aku percuma. Maaf aku gabisa ngucapin secara langsung, maaf aku gabisa merayakan secara langsung dihari bahagia mu, aku cuman bisa lakuin ini buat semua yang udah kamu kasi ke aku. sekali lagii selamat ulang tahunn yaaa icaaaaa
+hehe btw aku buat ini dari tanggal 22 Oktober semuanya
 Thank you for being you. Jangan pernah berubah jadi orang lain buat siapa pun, ya.`,
-  catatan: [   // hanya 3 kalimat; tiap shake satu kertas keluar secara acak
-    "I wish every day brings you so much happiness as you bring into my life.",
-    "You are loved more than you know. Jangan lupa istirahat ya.",
-    "Semoga semua doamu terkabul tahun ini. Peluk jauh dariku!"
+  catatan: [   // tiap shake, satu kertas keluar secara acak
+    "May Allah, take care of you whatever you are.",
+    "May Allah, give you the strength to face the difficult day",
+    "May Allah, give you patience to face all your trials"
   ]
 };
 /* ========================================= */
@@ -352,7 +342,7 @@ if (CONFIG.foto) { $('photo').style.backgroundImage = `url(${CONFIG.foto})`; $('
 $('env').onclick = () => { $('env').classList.add('open'); setTimeout(() => go('s2'), 800); };
 $('toNotes').onclick = () => { go('s3'); placeNotes(); };
 
-/* Botol catatan */
+/* ===== Botol catatan ===== */
 const JUMLAH_KERTAS = 14; // jumlah kertas yang terlihat di dalam botol
 const notes = [];
 function build() {
@@ -379,21 +369,42 @@ function shake() {
     n.style.top = (Math.random() * 190 + 70) + 'px';
     n.style.transform = `rotate(${Math.random() * 180 - 90}deg)`;
   });
-  setTimeout(() => { $('v-botol').classList.remove('shaking'); placeNotes();
-    openNotes(); }, 750);
+  setTimeout(() => {
+    $('v-botol').classList.remove('shaking'); placeNotes();
+    bukaKertas();
+  }, 750);
 }
-function pick3() /* kini 1 kertas acak */ { const a = [...CONFIG.catatan]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, 1); }
-function openNotes() {
-  $('papers').innerHTML = '';
-  pick3().forEach((t, i) => {
-    const c = document.createElement('div'); c.className = 'card'; c.textContent = t;
-    c.style.animationDelay = (i * 0.25) + 's'; c.style.rotate = '-2deg';
-    $('papers').appendChild(c);
-  });
+/* Antrian acak: setiap kalimat keluar sekali dulu sebelum ada yang berulang */
+let antrian = [], terakhir = null;
+function ambilCatatan() {
+  if (!antrian.length) {
+    antrian = [...CONFIG.catatan];
+    for (let i = antrian.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [antrian[i], antrian[j]] = [antrian[j], antrian[i]];
+    }
+    // jangan sampai kalimat terakhir putaran lalu langsung muncul lagi
+    if (antrian.length > 1 && antrian[antrian.length - 1] === terakhir) antrian.unshift(antrian.pop());
+  }
+  terakhir = antrian.pop();
+  return terakhir;
+}
+function bukaKertas() {
+  const kertas = document.createElement('div');
+  kertas.className = 'card';
+  kertas.style.rotate = '-2deg';
+  kertas.textContent = ambilCatatan();
+  const tutup = document.createElement('button');
+  tutup.className = 'x';
+  tutup.type = 'button';
+  tutup.setAttribute('aria-label', 'Tutup');
+  tutup.textContent = '✕';
+  tutup.onclick = () => $('modal').classList.remove('show');
+  kertas.appendChild(tutup);
+  $('papers').replaceChildren(kertas);
   $('modal').classList.add('show');
 }
 $('shake').onclick = shake;
-$('closeX').onclick = () => $('modal').classList.remove('show');
 $('again').onclick = () => { $('modal').classList.remove('show'); shake(); };
 $('modal').onclick = e => { if (e.target === $('modal')) $('modal').classList.remove('show'); };
 build();
