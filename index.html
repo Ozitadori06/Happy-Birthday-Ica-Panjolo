@@ -379,19 +379,6 @@ html{scroll-padding-top:100px}
 @keyframes hintBob{50%{transform:translateY(-6px)}}
 .hpop{position:absolute;left:50%;top:50%;z-index:6;pointer-events:none;font-size:22px;animation:hpop 1.3s cubic-bezier(.1,.7,.3,1) forwards}
 @keyframes hpop{to{transform:translate(var(--x),var(--y)) scale(1.2) rotate(var(--r));opacity:0}}
-/* --- Banjir kucing --- */
-#catFlood{position:fixed;inset:0;z-index:200;overflow:hidden}
-#catFlood .cfbg{position:absolute;inset:0;background:radial-gradient(70% 50% at 50% 40%,#ffc3d6,#f4a7bd 60%,#e87a9a);animation:fadeM .5s ease both}
-#catFlood .cfc{position:absolute;line-height:1;animation:cfIn .6s cubic-bezier(.2,1.6,.4,1) var(--d) both;filter:drop-shadow(0 6px 8px rgba(128,0,32,.25))}
-@keyframes cfIn{from{opacity:0;transform:translateY(70px) scale(0) rotate(calc(var(--r)*3))}to{opacity:1;transform:rotate(var(--r))}}
-#catFlood .cfmsg{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:2;white-space:nowrap;padding:8px 30px 10px;border-radius:999px;background:rgba(255,241,245,.95);border:3px solid #800020;color:#800020;font:700 clamp(36px,11vw,68px)/1.1 'Gaegu',cursive;box-shadow:0 14px 40px rgba(128,0,32,.35);animation:cfIn .7s cubic-bezier(.2,1.6,.4,1) 1s both;--r:-4deg;--d:0s}
-#catFlood.instant .cfbg,#catFlood.instant .cfc,#catFlood.instant .cfmsg{animation:none}
-#catFlood.out{pointer-events:none}
-#catFlood.out .cfc{animation:cfOut .85s cubic-bezier(.5,0,.8,.4) var(--o) both}
-@keyframes cfOut{from{opacity:1;transform:rotate(var(--r))}to{opacity:0;transform:translateY(-115vh) scale(1.3) rotate(calc(var(--r)*4))}}
-#catFlood.out .cfmsg{animation:cfFade .3s ease both}
-#catFlood.out .cfbg{animation:cfFade .6s ease .55s both}
-@keyframes cfFade{to{opacity:0}}
 </style>
 </head>
 <body>
@@ -833,27 +820,12 @@ setView('botol');
    (+07:00 = WIB, +08:00 = WITA, +09:00 = WIT).
    Tes cepat: tambahkan ?tes di akhir alamat web (kunci terbuka 12 detik kemudian). */
 (function(){
-  var BUKA_PADA='2026-12-04T15:15:00+07:00';
+  var BUKA_PADA='2026-12-04T15:35:00+07:00';
 
-  function catFlood(mid,intro){
-    var o=document.createElement('div');o.id='catFlood';if(intro)o.className='instant';
-    var W=window.innerWidth,H=window.innerHeight,z=Math.max(60,Math.min(96,W/6)),cols=Math.ceil(W/z)+1,rows=Math.ceil(H/z)+1;
-    var em=['🐱','😺','😸','😻','🐈','🐈‍⬛','😽','🐾'],h='<div class="cfbg"></div>';
-    for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){
-      h+='<span class="cfc" style="left:'+(c*z-z*.3+Math.random()*z*.3)+'px;top:'+(r*z-z*.2+Math.random()*z*.3)+'px;font-size:'+(z*(1+Math.random()*.5))+'px;--r:'+(Math.random()*50-25)+'deg;--d:'+Math.round(Math.random()*500+(rows-r)*45)+'ms;--o:'+Math.round(Math.random()*350)+'ms">'+em[Math.floor(Math.random()*em.length)]+'</span>';
-    }
-    o.innerHTML=h+'<div class="cfmsg">meow~ 💌</div>';
-    document.body.appendChild(o);
-    var cover=intro?700:(rows*45+500+650+450);
-    setTimeout(function(){
-      if(mid)mid();
-      setTimeout(function(){o.classList.add('out');setTimeout(function(){o.remove()},1900);},intro?150:500);
-    },cover);
-  }
   var el=document.getElementById('v-kunci');
   var target=Date.parse(BUKA_PADA);
   if(/[?&]tes(&|$)/.test(location.search))target=Date.now()+12000;
-  if(isNaN(target)||Date.now()>=target){el.hidden=true;catFlood(null,true);return;}   /* waktunya sudah lewat: tidak dikunci */
+  if(isNaN(target)||Date.now()>=target){el.hidden=true;return;}   /* waktunya sudah lewat: tidak dikunci */
 
   var $=function(id){return document.getElementById(id)};
   document.getElementById('v-botol').hidden=true;
@@ -904,8 +876,14 @@ setView('botol');
 
   /* buka dengan transisi tirai */
   $('kBuka').addEventListener('click',function(){
-    if(document.getElementById('catFlood'))return;
-    catFlood(function(){el.hidden=true;setView('botol');});
+    var veil=$('veil');
+    if(veil.classList.contains('on'))return;
+    veil.classList.add('on');
+    setTimeout(function(){
+      el.hidden=true;
+      setView('botol');
+      setTimeout(function(){veil.classList.remove('on')},180);
+    },550);
   });
 })();
 </script>
